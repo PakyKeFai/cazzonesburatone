@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #000; /* sfondo nero per i fuochi */
+    color: #fff;
+    margin: 0;
+    padding: 50px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  /* Canvas a schermo intero ma nascosto finché non si preme il bottone */
+  canvas {
+    display: none;           /* nascosto all'apertura */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;    /* permette di cliccare bottone sopra il canvas */
+  }
+  
